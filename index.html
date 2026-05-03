@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <link rel="icon" type="image/x-icon" href="C:\Users\Admin\Desktop\1777758764766.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Hat OpenJDK & المتجر الإلكتروني</title>
+    <!-- Tajawal & Cairo Fonts for Arabic -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo"><i class="fa-brands fa-redhat"></i> RED HAT</a>
+                <div class="nav-links">
+                    <a href="#">المنتجات</a>
+                    <a href="#">التقنيات</a>
+                    <a href="#">التعلم</a>
+                    <a href="#">بيئة المطور</a>
+                    <a href="#">المدونة</a>
+                    <a href="#">الفعاليات</a>
+                    <a href="#youtube-video">الفيديو</a>
+                </div>
+            </div>
+            <div class="nav-right">
+                <button class="icon-btn search-btn" id="search-btn" title="بحث"><i
+                        class="fa-solid fa-search"></i></button>
+                <button class="icon-btn user-btn" id="user-btn" title="الحساب"><i class="fa-solid fa-user"></i></button>
+                <button class="icon-btn cart-btn" id="cart-icon" title="السلة">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>تحميل إصدار Red Hat من OpenJDK</h1>
+            <p>إصدار Red Hat من OpenJDK هو تطبيق مفتوح المصدر لمنصة Java، الإصدار القياسي (Java SE).</p>
+            <div class="hero-buttons">
+                <button class="btn btn-red" onclick="alert('جاري التحميل...')">تحميل</button>
+                <button class="btn btn-outline" onclick="alert('خيارات أخرى...')">طرق أخرى للتجربة</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tab Bar -->
+    <div class="tab-bar">
+        <div class="tab-container">
+            <button class="tab-btn">نظرة عامة</button>
+            <button class="tab-btn active">التحميل/التثبيت</button>
+            <button class="tab-btn">البدء</button>
+        </div>
+    </div>
+
+    <!-- Content Grid (Replica part + Store part) -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Cards requested by user -->
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-brands fa-docker"></i></div>
+                    <h3>تحميل صور الحاويات</h3>
+                    <p>احصل على أحدث صور الحاويات لنشراتك (Deployments).</p>
+                    <a href="#" class="card-link">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-download"></i></div>
+                    <h3>تحميل Eclipse Temurin</h3>
+                    <p>احصل على ثنائيات Java SE المعتمدة وعالية الجودة.</p>
+                    <a href="#" class="card-link">اعرف المزيد <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+
+            <!-- YouTube Video Section -->
+            <section id="youtube-video" class="video-section">
+                <h2 class="section-title">فيديو تعريفي</h2>
+                <div class="video-wrapper">
+                    <iframe width="100%" height="500" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen style="border-radius: 10px;"></iframe>
+                </div>
+            </section>
+
+            <!-- E-commerce Store Section (Experimental Market) -->
+            <div class="store-section" id="store-section">
+                <h2 class="store-title">السوق الإلكتروني التجريبي</h2>
+                <div class="store-filters">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="servers">الخوادم</button>
+                    <button class="filter-btn" data-filter="software">البرمجيات</button>
+                    <button class="filter-btn" data-filter="accessories">الإكسسوارات</button>
+                </div>
+                <div class="products-grid" id="products-grid">
+                    <!-- Products injected by JS -->
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <section class="contact-section">
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>معلومات الاتصال</h3>
+                        <p>نحن هنا لخدمتك والإجابة على جميع استفساراتك.</p>
+                        <ul class="contact-list">
+                            <li><i class="fa-solid fa-phone"></i> <strong>رقم الهاتف:</strong> <a href="tel:770056351"
+                                    dir="ltr">770056351</a></li>
+                            <li><i class="fa-solid fa-envelope"></i> <strong>البريد الإلكتروني:</strong> <a
+                                    href="mailto:slahaldynhsnalftyny773@gmail.com">slahaldynhsnalftyny773@gmail.com</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Cookie Notification Box -->
+    <div class="cookie-notification" id="cookie-box">
+        <p>نستخدم ملفات تعريف الارتباط لنمنحك أفضل تجربة. <a href="#">اعرف المزيد</a></p>
+        <button id="accept-cookies" class="btn btn-red btn-small">موافق</button>
+    </div>
+
+    <!-- 10 Second Ad Banner -->
+    <div class="video-ad-banner" id="video-ad-banner">
+        <div class="ad-content-wrapper">
+            <button class="close-ad-btn" id="close-ad-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="video-container">
+                <video id="ad-video" autoplay muted playsinline loop>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو.
+                </video>
+            </div>
+            <div class="ad-text">
+                <h4>عرض خاص!</h4>
+                <p>احصل على خصم 20% على جميع برمجيات المؤسسات اليوم.</p>
+                <button class="btn btn-red btn-small" onclick="alert('تم تطبيق الخصم!')">تسوق الآن</button>
+                <div class="ad-timer">يغلق الإعلان خلال <span id="ad-timer-count">10</span> ثواني</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-shopping-cart"></i> سلة المشتريات</h3>
+            <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="empty-cart-msg">السلة فارغة حالياً</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span id="cart-total-price">0.00 ر.س</span>
+            </div>
+            <button class="btn btn-red w-100" id="checkout-btn" onclick="alert('تم تحويلك للدفع!')">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
